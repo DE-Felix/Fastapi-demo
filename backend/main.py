@@ -5,7 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from utils.exception_handlers import register_exception_handlers
 
-app = FastAPI(title="头条新闻 API")
+app = FastAPI(title="闻天下新闻 API")
 # 注册异常处理器
 register_exception_handlers(app)
 

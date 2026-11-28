@@ -1,4 +1,4 @@
-# 头条新闻（Toutiao News）
+# 闻天下新闻（Wen Tian Xia News）
 
 一个移动端新闻资讯应用：**FastAPI** 提供 REST API，**Vue 3 + Vant 4** 构建移动端界面，支持新闻浏览、分类、收藏、浏览历史、用户系统，并接入**通义千问（DashScope）** 实现流式 AI 问答。
 
